@@ -1,0 +1,48 @@
+{
+ "repo": "14000-addresses-apis-for-agents-by-agentpopulation",
+ "title": "Address points API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 14046,
+ "unique_urls": 14046,
+ "services": 3420,
+ "formats": {
+  "json": 13785,
+  "xml": 125,
+  "geojson": 71,
+  "csv": 65
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 6348,
+  "Government & Open Data": 4922,
+  "Transport & Mobility": 1088,
+  "Environment": 472,
+  "Hydrology & Oceans": 408,
+  "Weather & Climate": 244,
+  "Hazards": 191,
+  "Statistics & Economy": 125,
+  "Energy": 84,
+  "Health": 63,
+  "Aviation": 40,
+  "Maritime": 32,
+  "Finance": 21,
+  "Science": 8
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `address, addresses, adresse`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Address_points_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 14046
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
